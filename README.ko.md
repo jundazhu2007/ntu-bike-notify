@@ -16,8 +16,8 @@
 
 | 플랫폼 | 링크 |
 |---|---|
-| **iOS / iPadOS** (iPhone·iPad, 18.6 이상) | [App Store](https://apps.apple.com/us/app/ntu-bike-notify/id6831039286) |
-| **Android** (휴대폰·태블릿, Android 14 이상) | [APK 다운로드](../../releases/latest) (아래 설치 방법 참고) |
+| **iOS / iPadOS** (iPhone·iPad, 26.7.5 이상) | [App Store](https://apps.apple.com/us/app/ntu-bike-notify/id6831039286) |
+| **Android** (휴대폰·태블릿, Android 15 이상) | [APK 다운로드](../../releases/latest) (아래 설치 방법 참고) |
 | **웹 버전** (설치 불필요) | [실시간 지도](https://ntubikenotify.nannancat.tw/map/) · [공식 사이트](https://ntubikenotify.nannancat.tw/) |
 
 > Android 버전은 Google Play 비공개 테스트 중입니다. 정식 출시 전까지 APK를 직접 설치할 수 있습니다.
@@ -37,6 +37,8 @@
 - Android 1.2: 태블릿 화면, 홈 화면 위젯, 런처 바로가기, 대여소 공유
 - Android 1.3: 다크 모드(설정 → 외관), 큰 글자 크기에서도 정류소 배지가 잘리지 않도록 개선, '앱 정보'에 공식 사이트·개발자·GitHub·X 링크 추가, 개인정보 처리방침과 지원 페이지를 공식 사이트의 Android 페이지로 이전
 - iOS/iPadOS 1.3: iPad 레이아웃 수정, 동적 글꼴 크기와 손쉬운 사용 개선, 동작 줄이기 지원, Siri 요청을 기록하지 않음, '정보'에 링크 아이콘 추가
+- iOS/iPadOS 26.12.2(1.4 포함): 선택형 클라우드 계정(Apple, Google, 패스키 또는 사용자 이름으로 로그인해 iPhone과 iPad 간 시간표 동기화, 로그인하지 않아도 모든 기능 사용 가능), 2단계 인증과 백업 코드, 새로 만든 오픈소스 지도(이제 기본 지도: 완전 오프라인, 회전 가능, 나침반과 "휴대폰 방향 따라가기" 버튼), 아무것도 열어 주지 않는 선택형 1회 후원, 알림 벨. 버전 번호를 연.월.회차 형식으로 변경(26.12.2 = 2026년 12월 두 번째 버전). **최소 지원 OS가 iOS/iPadOS 26.7.5 이상으로 높아졌습니다.** 1.3 이하 버전은 2026-12-27 10:00(타이베이 시간)부터 사용할 수 없습니다.
+- Android 26.12.2: 선택형 클라우드 계정(사용자 이름과 비밀번호, 2단계 인증과 백업 코드, Google 로그인과 패스키), 알림 벨과 공지 푸시, iOS/iPadOS와 같은 연.월.회차 버전 번호. **최소 지원 OS가 Android 15 이상으로 높아졌습니다.**
 
 ## 스크린샷
 
@@ -73,7 +75,7 @@
 ## iOS/iPadOS 상세 정보
 
 - **다운로드**: [App Store](https://apps.apple.com/us/app/ntu-bike-notify/id6831039286) (무료)
-- **요구 사항**: iOS / iPadOS 18.6 이상 (iPhone·iPad)
+- **요구 사항**: iOS / iPadOS 26.7.5 이상 (iPhone·iPad)
 - **언어**: 번체 중국어, 영어, 일본어, 한국어 (앱 안의 설정 → 언어 또는 시스템 설정에서 변경)
 - **다이내믹 아일랜드 / 잠금 화면**: 알림 시간대에 Live Activity로 카운트다운과 대여 가능 대수를 표시합니다. 꺼져 있거나 지원되지 않으면 일반 알림으로 대체됩니다
 - **데이터 동기화**: 시간표, 알림 시간, 건물 위치 보정은 기기에 저장되고 **본인의 iCloud 개인 데이터베이스**에 동기화됩니다. 새 휴대폰에서 복원할 수 있으며 개발자는 내용을 볼 수 없습니다
@@ -84,15 +86,17 @@
 
 ## Android 설치
 
-1. [Releases](../../releases/latest)에서 `NTU-Bike-Notify-1.3.apk`를 다운로드합니다.
+1. [Releases](../../releases/latest)에서 `NTU-Bike-Notify-26.12.2.apk`를 다운로드합니다.
 2. 휴대폰에서 파일을 열고, 안내가 나오면 해당 출처(브라우저 / 파일)의 앱 설치를 허용합니다.
 3. 앱을 열고 알림을 허용합니다.
+
+> Android 15 이상이 필요합니다. Android 14 기기에서는 1.3 APK를 계속 사용하세요.
 
 **다운로드 확인** (선택): APK의 SHA-256은 릴리스 설명에 있습니다. 서명 인증서 SHA-256은 다음과 같습니다 `7d5ef38b3c7fef6b13525b83d2206db567f7ad5ee00c18ab14d21e40b45a8d64`.
 
 ```
-shasum -a 256 NTU-Bike-Notify-1.3.apk
-apksigner verify --print-certs NTU-Bike-Notify-1.3.apk
+shasum -a 256 NTU-Bike-Notify-26.12.2.apk
+apksigner verify --print-certs NTU-Bike-Notify-26.12.2.apk
 ```
 
 > 이 APK는 이후 출시될 Google Play 버전과 서명 키가 다릅니다. Play 버전을 설치하기 전에 이 버전을 먼저 삭제하세요.
@@ -100,7 +104,8 @@ apksigner verify --print-certs NTU-Bike-Notify-1.3.apk
 ## 개인정보
 
 - 시간표와 설정은 본인의 휴대폰에 저장됩니다 (iOS/iPadOS: iCloud, Android: 로컬 저장소 + Google 백업).
-- 서버는 알림 발송에 필요한 최소한의 사본(무작위 기기 ID와 시간표)만 보관합니다. **위치는 전송하지 않으며** 거리는 휴대폰에서 계산합니다. 계정, 광고, 추적이 없습니다.
+- 서버는 알림 발송에 필요한 최소한의 사본(무작위 기기 ID와 시간표)만 보관합니다. **위치는 전송하지 않으며** 거리는 휴대폰에서 계산합니다. 클라우드 계정은 선택 사항이며(로그인하지 않아도 모든 기능 사용 가능) 광고와 추적이 없습니다.
+- 로그인을 선택한 경우에만 서버가 시간표 동기화를 위해 계정 정보(사용자 이름, 솔트가 적용된 비밀번호 해시, 암호화된 2단계 인증 키, 어떤 Apple/Google 계정으로 로그인했는지 표시하기 위한 용도로만 쓰는 암호화된 주소)를 저장합니다. 앱에서 계정과 데이터를 삭제할 수 있습니다. 후원 결제는 Apple/Google이 처리하며 결제 정보는 받거나 저장하지 않습니다. 자세한 내용은 개인정보 처리방침을 확인하세요.
 - 개인정보 처리방침: [iOS/iPadOS](https://ntubikenotify.nannancat.tw/privacy/) · [Android](https://ntubikenotify.nannancat.tw/privacy/android/)
 - 지원: [iOS/iPadOS](https://ntubikenotify.nannancat.tw/support/) · [Android](https://ntubikenotify.nannancat.tw/support/android/)
 

@@ -16,8 +16,8 @@ A class-schedule-aware reminder for bike-sharing stations on the NTU campus (Tai
 
 | 平台 | 連結 |
 |---|---|
-| **iOS / iPadOS**（iPhone、iPad，18.6 以上） | [App Store](https://apps.apple.com/us/app/ntu-bike-notify/id6831039286) |
-| **Android**（手機與平板，Android 14+） | [下載 APK](../../releases/latest)（見下方安裝說明） |
+| **iOS / iPadOS**（iPhone、iPad，26.7.5 以上） | [App Store](https://apps.apple.com/us/app/ntu-bike-notify/id6831039286) |
+| **Android**（手機與平板，Android 15+） | [下載 APK](../../releases/latest)（見下方安裝說明） |
 | **網頁版**（免安裝） | [即時地圖](https://ntubikenotify.nannancat.tw/map/) · [官網](https://ntubikenotify.nannancat.tw/) |
 
 > Android 版正在 Google Play 封閉測試中，上架前先提供 APK 直接安裝。
@@ -37,6 +37,8 @@ A class-schedule-aware reminder for bike-sharing stations on the NTU campus (Tai
 - Android 1.2 新增：平板版面、桌面小工具、桌面長按捷徑、站點分享
 - Android 1.3 新增：深色模式（設定 → 外觀）、大字體時站點徽章不再被切掉、「關於」加上官網／開發者／GitHub／X 連結、隱私與支援改到官網的 Android 頁
 - iOS／iPadOS 1.3 新增：iPad 版面修正、大字體與輔助使用改善、支援減少動態效果、Siri 不再記錄請求、「關於」加上連結圖示
+- iOS／iPadOS 26.12.2（含 1.4）新增：選用的雲端帳號（Apple、Google、Passkey 或使用者名稱登入，課表在 iPhone 與 iPad 之間同步；不登入也能完整使用）、二次驗證與備援碼、全新開源地圖（現為預設地圖：完全離線、可旋轉，含指北針與「跟隨手機方向」）、選用的單次贊助（不解鎖任何功能）、通知鈴鐺。版本號改為年.月.版次（26.12.2＝2026 年 12 月第 2 版）。**系統需求提高為 iOS／iPadOS 26.7.5 以上**；1.3 以前的版本自 2026-12-27 10:00（台北時間）起無法使用。
+- Android 26.12.2 新增：選用的雲端帳號（使用者名稱與密碼、二次驗證與備援碼，另有 Google 登入與 Passkey）、通知鈴鐺與公告推播，版本號與 iOS／iPadOS 相同採年.月.版次。**系統需求提高為 Android 15 以上**。
 
 ## 截圖
 
@@ -73,7 +75,7 @@ A class-schedule-aware reminder for bike-sharing stations on the NTU campus (Tai
 ## iOS／iPadOS 版詳細資訊
 
 - **下載**：[App Store](https://apps.apple.com/us/app/ntu-bike-notify/id6831039286)（免費）
-- **系統需求**：iOS／iPadOS 18.6 以上（iPhone、iPad）
+- **系統需求**：iOS／iPadOS 26.7.5 以上（iPhone、iPad）
 - **語言**：繁體中文、English、日本語、한국어（可在 App 內「設定 → 語言」或系統設定切換）
 - **動態島／鎖定畫面**：下課前提醒期間顯示 Live Activity（倒數與可借車數）；關閉或不支援時自動降級為一般推播
 - **資料同步**：課表、提醒分鐘數、大樓位置校正存在 App 本機，並同步到**你自己的 iCloud 私人資料庫**，換手機可還原；開發者讀不到
@@ -87,16 +89,18 @@ A class-schedule-aware reminder for bike-sharing stations on the NTU campus (Tai
 
 ## Android 安裝
 
-1. 到 [Releases](../../releases/latest) 下載 `NTU-Bike-Notify-1.3.apk`。
+1. 到 [Releases](../../releases/latest) 下載 `NTU-Bike-Notify-26.12.2.apk`。
 2. 用手機開啟檔案；若系統詢問，允許「瀏覽器／檔案」安裝未知來源的應用程式。
 3. 開啟 App，允許通知，即可使用。
+
+> 需要 Android 15 以上；Android 14 的手機請繼續使用 1.3 版 APK。
 
 **驗證下載**（選用）：SHA-256 在 Release 說明裡；簽署憑證 SHA-256 為
 `7d5ef38b3c7fef6b13525b83d2206db567f7ad5ee00c18ab14d21e40b45a8d64`。
 
 ```
-shasum -a 256 NTU-Bike-Notify-1.3.apk
-apksigner verify --print-certs NTU-Bike-Notify-1.3.apk
+shasum -a 256 NTU-Bike-Notify-26.12.2.apk
+apksigner verify --print-certs NTU-Bike-Notify-26.12.2.apk
 ```
 
 > 此 APK 與日後 Google Play 版的簽署金鑰不同；改裝 Play 版前需先解除安裝此版本。
@@ -104,7 +108,8 @@ apksigner verify --print-certs NTU-Bike-Notify-1.3.apk
 ## 隱私
 
 - 課表與設定存在你自己的手機（iOS／iPadOS：iCloud；Android：本機＋Google 備份）。
-- 伺服器只保留發提醒所需的最小副本（隨機裝置編號與課表）；**不上傳位置**，距離在手機上計算；無帳號、無廣告、無追蹤。
+- 伺服器只保留發提醒所需的最小副本（隨機裝置編號與課表）；**不上傳位置**，距離在手機上計算；雲端帳號為選用（不登入也能完整使用）；無廣告、無追蹤。
+- 若你選擇登入雲端帳號，伺服器才會另外保存帳號資料（使用者名稱、加鹽雜湊的密碼、加密的二次驗證金鑰，以及僅用來顯示「登入的是哪一組 Apple／Google 帳號」的加密地址），用於同步課表；可在 App 內刪除帳號與資料。贊助由 Apple／Google 處理付款，我們不會取得或保存付款資料。詳見隱私權政策。
 - 隱私權政策：[iOS／iPadOS](https://ntubikenotify.nannancat.tw/privacy/) · [Android](https://ntubikenotify.nannancat.tw/privacy/android/)
 - 支援：[iOS／iPadOS](https://ntubikenotify.nannancat.tw/support/) · [Android](https://ntubikenotify.nannancat.tw/support/android/)
 

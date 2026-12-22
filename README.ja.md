@@ -16,8 +16,8 @@
 
 | プラットフォーム | リンク |
 |---|---|
-| **iOS / iPadOS**（iPhone・iPad、18.6 以上） | [App Store](https://apps.apple.com/us/app/ntu-bike-notify/id6831039286) |
-| **Android**（スマートフォン・タブレット、Android 14 以上） | [APK をダウンロード](../../releases/latest)（下のインストール手順を参照） |
+| **iOS / iPadOS**（iPhone・iPad、26.7.5 以上） | [App Store](https://apps.apple.com/us/app/ntu-bike-notify/id6831039286) |
+| **Android**（スマートフォン・タブレット、Android 15 以上） | [APK をダウンロード](../../releases/latest)（下のインストール手順を参照） |
 | **Web 版**（インストール不要） | [リアルタイム地図](https://ntubikenotify.nannancat.tw/map/) · [公式サイト](https://ntubikenotify.nannancat.tw/) |
 
 > Android 版は Google Play でクローズドテスト中です。公開までの間、APK を直接インストールできます。
@@ -37,6 +37,8 @@
 - Android 1.2：タブレット表示、ホーム画面ウィジェット、ランチャーのショートカット、ステーション共有
 - Android 1.3：ダークモード（設定 → 外観）、大きい文字サイズでもステーションのバッジが切れないよう改善、「アプリについて」に公式サイト／開発者／GitHub／X へのリンクを追加、プライバシーとサポートを公式サイトの Android ページに移行
 - iOS／iPadOS 1.3：iPad のレイアウト修正、ダイナミックタイプとアクセシビリティの改善、視差効果・動きを減らす設定に対応、Siri のリクエストを記録しない、「アプリについて」にリンクアイコンを追加
+- iOS／iPadOS 26.12.2（1.4 を含む）：任意のクラウドアカウント（Apple・Google・パスキー・ユーザー名でログインし、iPhone と iPad の間で時間割を同期。ログインしなくても全機能が使えます）、2 段階認証とバックアップコード、作り直したオープンソース地図（標準の地図になりました：完全オフライン、回転可能、コンパスと「端末の向きに合わせる」ボタン付き）、何も解放されない任意の 1 回限りの応援、通知ベル。バージョン番号を年.月.回数の形式に変更（26.12.2＝2026 年 12 月の 2 回目）。**対応 OS は iOS／iPadOS 26.7.5 以上に引き上げられました**。1.3 以前は 2026-12-27 10:00（台北時間）以降使えません。
+- Android 26.12.2：任意のクラウドアカウント（ユーザー名とパスワード、2 段階認証とバックアップコード、Google ログインとパスキー）、通知ベルとお知らせ通知、iOS／iPadOS と同じ年.月.回数のバージョン番号。**対応 OS は Android 15 以上に引き上げられました**。
 
 ## スクリーンショット
 
@@ -73,7 +75,7 @@
 ## iOS／iPadOS 版の詳細
 
 - **ダウンロード**：[App Store](https://apps.apple.com/us/app/ntu-bike-notify/id6831039286)（無料）
-- **動作環境**：iOS／iPadOS 18.6 以上（iPhone、iPad）
+- **動作環境**：iOS／iPadOS 26.7.5 以上（iPhone、iPad）
 - **言語**：繁体字中国語、英語、日本語、韓国語（アプリ内の「設定 → 言語」またはシステム設定で切り替え）
 - **ダイナミックアイランド／ロック画面**：通知の時間帯に Live Activity でカウントダウンと貸出可能台数を表示。無効または非対応の場合は通常の通知に切り替わります
 - **データ同期**：時間割・通知時間・建物位置の補正は端末に保存され、**あなた自身の iCloud プライベートデータベース**に同期されます。機種変更時に復元でき、開発者は内容を読めません
@@ -84,15 +86,17 @@
 
 ## Android のインストール
 
-1. [Releases](../../releases/latest) から `NTU-Bike-Notify-1.3.apk` をダウンロードします。
+1. [Releases](../../releases/latest) から `NTU-Bike-Notify-26.12.2.apk` をダウンロードします。
 2. スマートフォンでファイルを開き、確認が出たら（ブラウザ／ファイル）からのインストールを許可します。
 3. アプリを開き、通知を許可します。
+
+> Android 15 以上が必要です。Android 14 の端末では 1.3 の APK をご利用ください。
 
 **ダウンロードの確認**（任意）：APK の SHA-256 は Release の説明に記載しています。署名証明書の SHA-256 は次のとおりです `7d5ef38b3c7fef6b13525b83d2206db567f7ad5ee00c18ab14d21e40b45a8d64`.
 
 ```
-shasum -a 256 NTU-Bike-Notify-1.3.apk
-apksigner verify --print-certs NTU-Bike-Notify-1.3.apk
+shasum -a 256 NTU-Bike-Notify-26.12.2.apk
+apksigner verify --print-certs NTU-Bike-Notify-26.12.2.apk
 ```
 
 > この APK は、今後公開される Google Play 版とは署名鍵が異なります。Play 版を入れる前にこの版をアンインストールしてください。
@@ -100,7 +104,8 @@ apksigner verify --print-certs NTU-Bike-Notify-1.3.apk
 ## プライバシー
 
 - 時間割と設定はあなたの端末内に保存されます（iOS：iCloud、Android：端末内＋Google バックアップ）。
-- サーバーが保持するのは、通知の送信に必要な最小限のコピー（ランダムな端末 ID と時間割）のみです。**位置情報は送信しません**。距離は端末内で計算します。アカウント登録・広告・トラッキングはありません。
+- サーバーが保持するのは、通知の送信に必要な最小限のコピー（ランダムな端末 ID と時間割）のみです。**位置情報は送信しません**。距離は端末内で計算します。クラウドアカウントは任意です（ログインしなくても全機能が使えます）。広告・トラッキングはありません。
+- ログインを選んだ場合のみ、サーバーは時間割の同期のためにアカウント情報（ユーザー名、ソルト付きハッシュ化したパスワード、暗号化した 2 段階認証キー、どの Apple／Google アカウントでログインしたかを表示するためだけの暗号化したアドレス）を保存します。アプリ内でアカウントとデータを削除できます。応援の支払いは Apple／Google が処理し、決済情報を当方が受け取ったり保存したりすることはありません。詳しくはプライバシーポリシーをご覧ください。
 - プライバシーポリシー：[iOS／iPadOS](https://ntubikenotify.nannancat.tw/privacy/) ・ [Android](https://ntubikenotify.nannancat.tw/privacy/android/)
 - サポート：[iOS／iPadOS](https://ntubikenotify.nannancat.tw/support/) ・ [Android](https://ntubikenotify.nannancat.tw/support/android/)
 

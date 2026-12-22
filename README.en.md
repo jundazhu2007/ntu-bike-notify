@@ -16,8 +16,8 @@ A reminder app for bike-sharing stations on the National Taiwan University (NTU)
 
 | Platform | Link |
 |---|---|
-| **iOS / iPadOS** (iPhone and iPad, 18.6+) | [App Store](https://apps.apple.com/us/app/ntu-bike-notify/id6831039286) |
-| **Android** (phones and tablets, Android 14+) | [Download APK](../../releases/latest) (see install steps below) |
+| **iOS / iPadOS** (iPhone and iPad, 26.7.5+) | [App Store](https://apps.apple.com/us/app/ntu-bike-notify/id6831039286) |
+| **Android** (phones and tablets, Android 15+) | [Download APK](../../releases/latest) (see install steps below) |
 | **Web** (no install) | [Live map](https://ntubikenotify.nannancat.tw/map/) · [Website](https://ntubikenotify.nannancat.tw/) |
 
 > The Android version is in closed testing on Google Play. Until it is published, you can install the APK directly.
@@ -37,6 +37,8 @@ A reminder app for bike-sharing stations on the National Taiwan University (NTU)
 - Android 1.2: tablet layouts, a home-screen widget, launcher shortcuts and station sharing
 - Android 1.3: dark mode (Settings → Appearance), station badges no longer clipped at large text sizes, About links to the website / developer / GitHub / X, privacy and support moved to the website's Android pages
 - iOS / iPadOS 1.3: iPad layout fixes, Dynamic Type and accessibility improvements, Reduce Motion support, Siri requests are no longer logged, About icon links
+- iOS / iPadOS 26.12.2 (includes 1.4): optional cloud account (sign in with Apple, Google, a passkey or a username; your schedule syncs between iPhone and iPad; everything still works without signing in), two-step verification and recovery codes, a rebuilt open-source map (now the default: fully offline, rotatable, with a compass and a "follow phone direction" button), an optional one-time tip that unlocks nothing, and a notification bell. Version numbers are now year.month.release (26.12.2 = the 2nd release of December 2026). **The minimum system is now iOS / iPadOS 26.7.5**; version 1.3 and earlier stop working on 2026-12-27 10:00 (Taipei time).
+- Android 26.12.2: optional cloud account (username and password with two-step verification and recovery codes, plus Google sign-in and passkeys), a notification bell with announcements, and the same year.month.release version numbers. **The minimum system is now Android 15.**
 
 ## Screenshots
 
@@ -73,7 +75,7 @@ A reminder app for bike-sharing stations on the National Taiwan University (NTU)
 ## iOS / iPadOS details
 
 - **Download**: [App Store](https://apps.apple.com/us/app/ntu-bike-notify/id6831039286) (free)
-- **Requirements**: iOS / iPadOS 18.6 or later (iPhone and iPad)
+- **Requirements**: iOS / iPadOS 26.7.5 or later (iPhone and iPad)
 - **Languages**: Traditional Chinese, English, Japanese, Korean (switch in the app under Settings → Language, or in system settings)
 - **Dynamic Island / Lock Screen**: a Live Activity shows the countdown and available bikes during the reminder window; it falls back to a regular notification if disabled or unsupported
 - **Data sync**: your schedule, reminder time and building corrections are stored on the device and synced to **your own private iCloud database**, so they restore on a new phone; the developer cannot read them
@@ -84,15 +86,17 @@ A reminder app for bike-sharing stations on the National Taiwan University (NTU)
 
 ## Android installation
 
-1. Download `NTU-Bike-Notify-1.3.apk` from [Releases](../../releases/latest).
+1. Download `NTU-Bike-Notify-26.12.2.apk` from [Releases](../../releases/latest).
 2. Open the file on your phone; if prompted, allow installing apps from this source (browser / Files).
 3. Open the app and allow notifications.
+
+> Requires Android 15 or later. On Android 14, keep using the 1.3 APK.
 
 **Verify the download** (optional): the APK SHA-256 is in the release notes; the signing certificate SHA-256 is `7d5ef38b3c7fef6b13525b83d2206db567f7ad5ee00c18ab14d21e40b45a8d64`.
 
 ```
-shasum -a 256 NTU-Bike-Notify-1.3.apk
-apksigner verify --print-certs NTU-Bike-Notify-1.3.apk
+shasum -a 256 NTU-Bike-Notify-26.12.2.apk
+apksigner verify --print-certs NTU-Bike-Notify-26.12.2.apk
 ```
 
 > This APK uses a different signing key from the future Google Play version; uninstall it before installing the Play version.
@@ -100,7 +104,8 @@ apksigner verify --print-certs NTU-Bike-Notify-1.3.apk
 ## Privacy
 
 - Your schedule and settings stay on your phone (iOS / iPadOS: iCloud; Android: local storage plus Google backup).
-- The server keeps only the minimum copy needed to send reminders (a random device ID and your schedule). **Location is never uploaded**; distances are computed on your phone. No accounts, ads or tracking.
+- The server keeps only the minimum copy needed to send reminders (a random device ID and your schedule). **Location is never uploaded**; distances are computed on your phone. A cloud account is optional (everything works without signing in); no ads or tracking.
+- Only if you choose to sign in, the server also stores your account (username, a salted hash of your password, an encrypted two-step key, and an encrypted address used only to show which Apple / Google account you signed in with) to sync your schedule; you can delete your account and data in the app. Tips are paid through Apple / Google; we never receive or store payment details. See the privacy policy for details.
 - Privacy policy: [iOS / iPadOS](https://ntubikenotify.nannancat.tw/privacy/) · [Android](https://ntubikenotify.nannancat.tw/privacy/android/)
 - Support: [iOS / iPadOS](https://ntubikenotify.nannancat.tw/support/) · [Android](https://ntubikenotify.nannancat.tw/support/android/)
 
