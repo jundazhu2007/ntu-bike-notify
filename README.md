@@ -42,6 +42,7 @@ A class-schedule-aware reminder for bike-sharing stations on the NTU campus (Tai
 - iOS／iPadOS 26.12.2（含 1.4）新增：選用的雲端帳號（Apple、Google、Passkey 或使用者名稱登入，課表在 iPhone 與 iPad 之間同步；不登入也能完整使用）、二次驗證與備援碼、全新開源地圖（現為預設地圖：完全離線、可旋轉，含指北針與「跟隨手機方向」）、選用的單次贊助（不解鎖任何功能）、通知鈴鐺。版本號改為年.月.版次（26.12.2＝2026 年 12 月第 2 版）。**系統需求提高為 iOS／iPadOS 26.7.4 以上**；1.3 以前的版本自 2026-12-27 10:00（台北時間）起無法使用。
 - iOS／iPadOS 26.12.3 新增：可授權楠楠筆記讀取課表（唯讀、可隨時在「帳號 → 已授權的 App」撤銷；也可不登入、一次性匯出）。系統需求為 iOS／iPadOS 26.7.4 以上。
 - Android 26.12.2 新增：選用的雲端帳號（使用者名稱與密碼、二次驗證與備援碼，另有 Google 登入與 Passkey）、通知鈴鐺與公告推播，版本號與 iOS／iPadOS 相同採年.月.版次。**系統需求提高為 Android 15 以上**。
+- iOS／iPadOS 與 Android 26.12.4 新增：掃描 QR Code 即可與楠楠筆記配對，把課表一次帶進筆記；也可改用配對碼手動輸入。
 
 ## 截圖
 
@@ -92,7 +93,7 @@ A class-schedule-aware reminder for bike-sharing stations on the NTU campus (Tai
 
 ## Android 安裝
 
-1. 到 [Releases](../../releases/latest) 下載 `NTU-Bike-Notify-26.12.2.apk`。
+1. 到 [Releases](../../releases/latest) 下載 `NTU-Bike-Notify-26.12.4.apk`。
 2. 用手機開啟檔案；若系統詢問，允許「瀏覽器／檔案」安裝未知來源的應用程式。
 3. 開啟 App，允許通知，即可使用。
 
@@ -102,8 +103,8 @@ A class-schedule-aware reminder for bike-sharing stations on the NTU campus (Tai
 `7d5ef38b3c7fef6b13525b83d2206db567f7ad5ee00c18ab14d21e40b45a8d64`。
 
 ```
-shasum -a 256 NTU-Bike-Notify-26.12.2.apk
-apksigner verify --print-certs NTU-Bike-Notify-26.12.2.apk
+shasum -a 256 NTU-Bike-Notify-26.12.4.apk
+apksigner verify --print-certs NTU-Bike-Notify-26.12.4.apk
 ```
 
 > 此 APK 與日後 Google Play 版的簽署金鑰不同；改裝 Play 版前需先解除安裝此版本。

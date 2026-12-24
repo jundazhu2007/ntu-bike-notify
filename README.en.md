@@ -41,6 +41,7 @@ A reminder app for bike-sharing stations on the National Taiwan University (NTU)
 - iOS / iPadOS 1.3: iPad layout fixes, Dynamic Type and accessibility improvements, Reduce Motion support, Siri requests are no longer logged, About icon links
 - iOS / iPadOS 26.12.2 (includes 1.4): optional cloud account (sign in with Apple, Google, a passkey or a username; your schedule syncs between iPhone and iPad; everything still works without signing in), two-step verification and recovery codes, a rebuilt open-source map (now the default: fully offline, rotatable, with a compass and a "follow phone direction" button), an optional one-time tip that unlocks nothing, and a notification bell. Version numbers are now year.month.release (26.12.2 = the 2nd release of December 2026). **The minimum system is now iOS / iPadOS 26.7.5**; version 1.3 and earlier stop working on 2026-12-27 10:00 (Taipei time).
 - Android 26.12.2: optional cloud account (username and password with two-step verification and recovery codes, plus Google sign-in and passkeys), a notification bell with announcements, and the same year.month.release version numbers. **The minimum system is now Android 15.**
+- iOS / iPadOS and Android 26.12.4: scan a QR code to pair with NanNan Notes and bring your schedule into your notes in one step; you can also enter a pairing code by hand.
 
 ## Screenshots
 
@@ -88,7 +89,7 @@ A reminder app for bike-sharing stations on the National Taiwan University (NTU)
 
 ## Android installation
 
-1. Download `NTU-Bike-Notify-26.12.2.apk` from [Releases](../../releases/latest).
+1. Download `NTU-Bike-Notify-26.12.4.apk` from [Releases](../../releases/latest).
 2. Open the file on your phone; if prompted, allow installing apps from this source (browser / Files).
 3. Open the app and allow notifications.
 
@@ -97,8 +98,8 @@ A reminder app for bike-sharing stations on the National Taiwan University (NTU)
 **Verify the download** (optional): the APK SHA-256 is in the release notes; the signing certificate SHA-256 is `7d5ef38b3c7fef6b13525b83d2206db567f7ad5ee00c18ab14d21e40b45a8d64`.
 
 ```
-shasum -a 256 NTU-Bike-Notify-26.12.2.apk
-apksigner verify --print-certs NTU-Bike-Notify-26.12.2.apk
+shasum -a 256 NTU-Bike-Notify-26.12.4.apk
+apksigner verify --print-certs NTU-Bike-Notify-26.12.4.apk
 ```
 
 > This APK uses a different signing key from the future Google Play version; uninstall it before installing the Play version.
