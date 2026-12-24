@@ -2,6 +2,8 @@
 
 <p align="center"><a href="README.md">繁體中文</a> · <b>English</b> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a></p>
 
+<p align="center"><a href="https://apps.apple.com/us/app/ntu-bike-notify/id6831039286"><img src="img/app-store-badge-en.svg" height="48" alt="Download on the App Store"></a></p>
+
 <h3 align="center">🌐 <a href="https://ntubikenotify.nannancat.tw/">Official website｜ntubikenotify.nannancat.tw</a></h3>
 
 <p align="center"><a href="https://ntubikenotify.nannancat.tw/">Official website</a> · <a href="https://apps.apple.com/us/app/ntu-bike-notify/id6831039286">App Store</a> · <a href="../../releases/latest">Download APK</a> · <a href="https://ntubikenotify.nannancat.tw/map/">Web map</a></p>
@@ -116,3 +118,5 @@ apksigner verify --print-certs NTU-Bike-Notify-26.12.2.apk
 - This is an independent personal project, not affiliated with or endorsed by National Taiwan University or YouBike.
 
 This repository contains release files and documentation only, not source code. © 2026 All rights reserved.
+
+App Store is a service mark of Apple Inc., registered in the U.S. and other countries.

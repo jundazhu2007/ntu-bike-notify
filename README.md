@@ -2,6 +2,8 @@
 
 <p align="center"><b>繁體中文</b> · <a href="README.en.md">English</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a></p>
 
+<p align="center"><a href="https://apps.apple.com/us/app/ntu-bike-notify/id6831039286"><img src="img/app-store-badge-zh.svg" height="48" alt="在 App Store 下載"></a></p>
+
 <h3 align="center">🌐 <a href="https://ntubikenotify.nannancat.tw/">官網｜ntubikenotify.nannancat.tw</a></h3>
 
 <p align="center"><a href="https://ntubikenotify.nannancat.tw/">官網</a> · <a href="https://apps.apple.com/us/app/ntu-bike-notify/id6831039286">App Store</a> · <a href="../../releases/latest">下載 APK</a> · <a href="https://ntubikenotify.nannancat.tw/map/">網頁版地圖</a></p>
@@ -121,3 +123,5 @@ apksigner verify --print-certs NTU-Bike-Notify-26.12.2.apk
 - 本 App 為獨立個人專案，與臺灣大學、YouBike（微笑單車）無隸屬或背書關係。
 
 本 repo 僅提供發佈檔案與說明，不包含原始碼。© 2026 All rights reserved.
+
+App Store is a service mark of Apple Inc., registered in the U.S. and other countries.
