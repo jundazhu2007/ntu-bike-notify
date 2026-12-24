@@ -16,7 +16,7 @@ A class-schedule-aware reminder for bike-sharing stations on the NTU campus (Tai
 
 | 平台 | 連結 |
 |---|---|
-| **iOS / iPadOS**（iPhone、iPad，26.7.5 以上） | [App Store](https://apps.apple.com/us/app/ntu-bike-notify/id6831039286) |
+| **iOS / iPadOS**（iPhone、iPad，26.7.4 以上） | [App Store](https://apps.apple.com/us/app/ntu-bike-notify/id6831039286) |
 | **Android**（手機與平板，Android 15+） | [下載 APK](../../releases/latest)（見下方安裝說明） |
 | **網頁版**（免安裝） | [即時地圖](https://ntubikenotify.nannancat.tw/map/) · [官網](https://ntubikenotify.nannancat.tw/) |
 
@@ -37,7 +37,8 @@ A class-schedule-aware reminder for bike-sharing stations on the NTU campus (Tai
 - Android 1.2 新增：平板版面、桌面小工具、桌面長按捷徑、站點分享
 - Android 1.3 新增：深色模式（設定 → 外觀）、大字體時站點徽章不再被切掉、「關於」加上官網／開發者／GitHub／X 連結、隱私與支援改到官網的 Android 頁
 - iOS／iPadOS 1.3 新增：iPad 版面修正、大字體與輔助使用改善、支援減少動態效果、Siri 不再記錄請求、「關於」加上連結圖示
-- iOS／iPadOS 26.12.2（含 1.4）新增：選用的雲端帳號（Apple、Google、Passkey 或使用者名稱登入，課表在 iPhone 與 iPad 之間同步；不登入也能完整使用）、二次驗證與備援碼、全新開源地圖（現為預設地圖：完全離線、可旋轉，含指北針與「跟隨手機方向」）、選用的單次贊助（不解鎖任何功能）、通知鈴鐺。版本號改為年.月.版次（26.12.2＝2026 年 12 月第 2 版）。**系統需求提高為 iOS／iPadOS 26.7.5 以上**；1.3 以前的版本自 2026-12-27 10:00（台北時間）起無法使用。
+- iOS／iPadOS 26.12.2（含 1.4）新增：選用的雲端帳號（Apple、Google、Passkey 或使用者名稱登入，課表在 iPhone 與 iPad 之間同步；不登入也能完整使用）、二次驗證與備援碼、全新開源地圖（現為預設地圖：完全離線、可旋轉，含指北針與「跟隨手機方向」）、選用的單次贊助（不解鎖任何功能）、通知鈴鐺。版本號改為年.月.版次（26.12.2＝2026 年 12 月第 2 版）。**系統需求提高為 iOS／iPadOS 26.7.4 以上**；1.3 以前的版本自 2026-12-27 10:00（台北時間）起無法使用。
+- iOS／iPadOS 26.12.3 新增：可授權楠楠筆記讀取課表（唯讀、可隨時在「帳號 → 已授權的 App」撤銷；也可不登入、一次性匯出）。系統需求為 iOS／iPadOS 26.7.4 以上。
 - Android 26.12.2 新增：選用的雲端帳號（使用者名稱與密碼、二次驗證與備援碼，另有 Google 登入與 Passkey）、通知鈴鐺與公告推播，版本號與 iOS／iPadOS 相同採年.月.版次。**系統需求提高為 Android 15 以上**。
 
 ## 截圖
@@ -75,7 +76,7 @@ A class-schedule-aware reminder for bike-sharing stations on the NTU campus (Tai
 ## iOS／iPadOS 版詳細資訊
 
 - **下載**：[App Store](https://apps.apple.com/us/app/ntu-bike-notify/id6831039286)（免費）
-- **系統需求**：iOS／iPadOS 26.7.5 以上（iPhone、iPad）
+- **系統需求**：iOS／iPadOS 26.7.4 以上（iPhone、iPad）
 - **語言**：繁體中文、English、日本語、한국어（可在 App 內「設定 → 語言」或系統設定切換）
 - **動態島／鎖定畫面**：下課前提醒期間顯示 Live Activity（倒數與可借車數）；關閉或不支援時自動降級為一般推播
 - **資料同步**：課表、提醒分鐘數、大樓位置校正存在 App 本機，並同步到**你自己的 iCloud 私人資料庫**，換手機可還原；開發者讀不到
